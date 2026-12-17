@@ -3,9 +3,9 @@
 # All-Stars Reconnected
 
 Online races with your friends in **Sonic & SEGA All-Stars Racing** (PC, Steam), through the game's own Multiplayer menus:
-Play with Friends, Play with Everyone, Steam "Join Game" and invites. Up to 8 players per lobby, as on the consoles.
+Play with Friends, Play with Everyone, Steam "Join Game" and invites. Up to 16 players per lobby.
 
-This repository holds the mod's **source code, tools and tests**. To play, download the release from the mod's
+This repository holds the mod's **source code, tools and tests**. (The source here is version 1.2.2's; 1.3.0's follows later.) To play, download the release from the mod's
 [GameBanana page](https://gamebanana.com/mods/731708) and follow its README (`package/README.txt` here is the same text). You also need the
 [ChaoGarage mod loader](https://github.com/Demaunix/ChaoGarage/releases/latest).
 
